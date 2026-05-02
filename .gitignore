@@ -8,3 +8,4 @@
 !.yarn/patches
 !.yarn/plugins
 !.yarn/releases
+!.yarn/versions
